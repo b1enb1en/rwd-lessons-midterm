@@ -1,0 +1,23 @@
+MOBILE FIRST DESIGN:
+means designing your website for the smallest screens first (phone ~300-400px), then adding enhancements for larger screens using media queries.
+
+WHY MOBILE FIRST?
+User Behavior -> Majority of users browse via mobile.
+Constraints drive clarity -> Start with essentials only.
+Performance -> optimized for weaker networks and devices.
+progressive Enhancement -> easier to build up than to cut down.
+
+COMPARISON of LAYOUT STRATEGIES:
+MOBILE-FIRST - uses min-width, and starts with the smallest screen. It is lightweight default, easier scalability, recommended by Google/MDN. But hard if design mockup is desktop-only. This is Best for Modern Web apps, e-commerce, responsive sites.
+DESKTOP-FIRST - starts with a larger screen, then strip down for smaller screens, uses breakpoint (max-width). It Matches traditional design process, and easier if only dewsktop design exists, but it has a risk of bloated code, performance issues on mobile, considered legacy. This is best for admin dashboards, intranet systems, desktop-heavy apps.
+HYBRID - Mix of both, and uses both max-width and min-width. It is flexible, works when there are unusual edge cases, but this has a inconsistent mental model, hard to maintain, confusing in team projects. This is best for Quick fixes, small projects, solo devs who know the trade-offs.
+
+Activity:
+
+instructions:
+Create a card with 
+title 
+short descript
+button
+2. Mobile default (≤600px): card is 100% width (stacked).
+3. Larger Screens(≥601px): cards appear side by side using flexbox.
